@@ -1,0 +1,179 @@
+inputs:
+  periods_csv: agg_periods.csv
+  counts_csv: agg_counts.csv
+  scenario_csv: scenario_two.csv
+optimization:
+  n_years: 10
+  discount_rate: 0.03
+  solver: highs
+  mip_rel_gap: 0.001
+assets:
+  furnace_1:
+    component_id: el_demand_furnace_1
+    demand_column: furnace_1_W
+    carrier: electricity
+    conversion_efficiency: 0.9
+  furnace_2:
+    component_id: el_demand_furnace_2
+    demand_column: furnace_2_W
+    carrier: electricity
+    conversion_efficiency: 0.88
+  steam_pipe_1:
+    component_id: el_equiv_loss_pipe_1
+    demand_column: pipe_1_equiv_el_W
+    carrier: electricity
+    conversion_efficiency: 0.9
+  steam_pipe_2:
+    component_id: el_equiv_loss_pipe_2
+    demand_column: pipe_2_equiv_el_W
+    carrier: electricity
+    conversion_efficiency: 0.9
+measures:
+- id: furnace_1_insulation
+  type: thermal_insulation
+  target_asset: furnace_1
+  case:
+    name: furnace_1_enclosure
+    type: process
+    baseline:
+      T_medium: 80
+      T_ambient: 20
+      contact_with_soil: false
+      length: 2
+      width: 2
+      height: 2
+      insulation_thicknesses:
+      - 0.02
+      insulation_thermal_conductivities:
+      - 0.04
+      eps_outer: 0.8
+    improved:
+      T_medium: 80
+      T_ambient: 20
+      contact_with_soil: false
+      length: 2
+      width: 2
+      height: 2
+      insulation_thicknesses:
+      - 0.12
+      insulation_thermal_conductivities:
+      - 0.04
+      eps_outer: 0.8
+    cost_parameters:
+      basic_shape: cube
+      base_costs_per_m2: 80
+      variable_costs_insulation_material_per_m3: 300
+- id: furnace_2_insulation
+  type: thermal_insulation
+  target_asset: furnace_2
+  case:
+    name: furnace_2_enclosure
+    type: process
+    baseline:
+      T_medium: 95
+      T_ambient: 20
+      contact_with_soil: false
+      length: 3
+      width: 2
+      height: 2
+      insulation_thicknesses:
+      - 0.03
+      insulation_thermal_conductivities:
+      - 0.04
+      eps_outer: 0.8
+    improved:
+      T_medium: 95
+      T_ambient: 20
+      contact_with_soil: false
+      length: 3
+      width: 2
+      height: 2
+      insulation_thicknesses:
+      - 0.1
+      insulation_thermal_conductivities:
+      - 0.04
+      eps_outer: 0.8
+    cost_parameters:
+      basic_shape: cube
+      base_costs_per_m2: 140
+      variable_costs_insulation_material_per_m3: 650
+- id: steam_pipe_1_insulation
+  type: thermal_insulation
+  target_asset: steam_pipe_1
+  case:
+    name: steam_pipe_1
+    type: pipe
+    pipe_length_m: 20
+    baseline:
+      T_medium: 90
+      T_ambient: 20
+      inner_pipe_diameter: 0.06
+      outer_insulation_diameters:
+      - 0.08
+      inner_insulation_diameters:
+      - 0.06
+      insulation_thermal_conductivities:
+      - 0.04
+      eps_outer: 0.8
+      location: indoor
+      orientation_pipe: horizontal
+      average_air_velocity: null
+      height_pipe: null
+    improved:
+      T_medium: 90
+      T_ambient: 20
+      inner_pipe_diameter: 0.06
+      outer_insulation_diameters:
+      - 0.16
+      inner_insulation_diameters:
+      - 0.06
+      insulation_thermal_conductivities:
+      - 0.04
+      eps_outer: 0.8
+      location: indoor
+      orientation_pipe: horizontal
+      average_air_velocity: null
+      height_pipe: null
+    cost_parameters:
+      base_costs_per_m2: 80
+      variable_costs_insulation_material_per_m3: 300
+- id: steam_pipe_2_insulation
+  type: thermal_insulation
+  target_asset: steam_pipe_2
+  case:
+    name: steam_pipe_2
+    type: pipe
+    pipe_length_m: 35
+    baseline:
+      T_medium: 90
+      T_ambient: 20
+      inner_pipe_diameter: 0.06
+      outer_insulation_diameters:
+      - 0.08
+      inner_insulation_diameters:
+      - 0.06
+      insulation_thermal_conductivities:
+      - 0.04
+      eps_outer: 0.8
+      location: indoor
+      orientation_pipe: horizontal
+      average_air_velocity: null
+      height_pipe: null
+    improved:
+      T_medium: 90
+      T_ambient: 20
+      inner_pipe_diameter: 0.06
+      outer_insulation_diameters:
+      - 0.14
+      inner_insulation_diameters:
+      - 0.06
+      insulation_thermal_conductivities:
+      - 0.04
+      eps_outer: 0.8
+      location: indoor
+      orientation_pipe: horizontal
+      average_air_velocity: null
+      height_pipe: null
+    cost_parameters:
+      base_costs_per_m2: 220
+      variable_costs_insulation_material_per_m3: 900

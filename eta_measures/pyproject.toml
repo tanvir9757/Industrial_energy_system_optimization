@@ -1,0 +1,71 @@
+[project]
+name = "eta-measures"
+version = "0.1.0"
+description = "Class model and UML representation for transformation measures in MISTRAL"
+license = "BSD-2-Clause"
+readme = "README.rst"
+requires-python = ">=3.10.0, <3.13.0"
+authors = [
+    {name = "Technical University of Darmstadt, Institute for Production Management, Technology and Machine Tools (PTW)", email="info@ptw.tu-darmstadt.de"}
+]
+dynamic = ["classifiers", "dependencies"]
+keywords = ["transformation-measures", "uml", "energy", "mistral"]
+
+
+[tool.poetry]
+requires-poetry = ">=2.0"
+
+#  '^' limits to the next major version, '~' limits to the next minor version
+# e.g. ^3.9.0: 3.9.0 <= x < 4.0.0 and ~3.9.0: 3.9.0 <= x < 3.10.0
+[tool.poetry.dependencies]
+python = ">=3.11, <3.13"
+# Additional dependencies for development
+pandas = ">=2,<4"
+matplotlib = "^3.10.9"
+networkx = "^3.6.1"
+pyomo = "^6.10.0"
+highspy = "^1.14.0"
+[tool.poetry.group.dev.dependencies]
+# Linting and formatting
+ruff = "^0.11.9"
+# English spell checking
+codespell = "^2.4.1"
+# Testing
+pytest = "^8.3.5"
+# Type checking
+mypy = "^1.16.0"
+pytest-cov = "^6.1.1"
+pre-commit = "^4.2.0"
+ipykernel = "^7.2.0"
+
+[tool.pytest.ini_options]
+log_cli = true
+log_cli_level = 20
+log_cli_format = "[%(levelname)s: %(name)s] %(message)s"
+testpaths = [
+    "tests",
+]
+
+[tool.ruff]
+line-length = 120
+indent-width = 4
+required-version = ">=0.11.2"
+target-version= "py310"
+output-format = "concise"
+
+[tool.ruff.lint.extend-per-file-ignores]
+"__init__.py" = ["F401"]
+
+[tool.ruff.lint.isort]
+combine-as-imports = true
+force-wrap-aliases = true
+
+[tool.codespell]
+skip = "*.lock, ./docs/_build, */reference_model_by_hand.ipynb, */reference_model_demo.ipynb, */measure_synergy.ipynb"
+quiet-level = 3
+ignore-words-list = "oder,prozess,explizit,abstraktion,aktive,als,passt"
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0"]
+build-backend = "poetry.core.masonry.api"

@@ -1,0 +1,59 @@
+# This CITATION.cff file follows the cffinit style.
+# Visit https://bit.ly/cffinit to generate yours today.
+
+cff-version: 1.2.0
+title: eta-components
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - family-names: Frank
+    given-names: Michael
+    email: m.frank@ptw.tu-darmstadt.de
+    orcid: "https://orcid.org/0000-0002-8614-2231"
+    affiliation: Technical University of Darmstadt
+  - family-names: Gölz
+    given-names: Jonas
+    orcid: "https://orcid.org/0009-0001-1588-3788"
+    affiliation: Technical University of Darmstadt
+  - family-names: Samayoa
+    given-names: David Antonio Renderos
+    orcid: "https://orcid.org/0009-0004-3905-2112"
+    affiliation: Technical University of Darmstadt
+  - family-names: Kramer
+    given-names: Matu
+    orcid: "https://orcid.org/0009-0008-3603-1200"
+    affiliation: Technical University of Darmstadt
+  - family-names: Ioshchikhes
+    given-names: Borys
+    orcid: "https://orcid.org/0000-0003-2798-4276"
+    affiliation: Technical University of Darmstadt
+  - family-names: Weigold
+    given-names: Matthias
+    orcid: "https://orcid.org/0000-0002-7820-8544"
+    affiliation: Technical University of Darmstadt
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.20623140
+    description: Repository
+repository-code: "https://git.ptw.maschinenbau.tu-darmstadt.de/eta-fabrik/public/eta-components"
+url: "https://www.ptw.tu-darmstadt.de"
+abstract: >-
+  MILP library for modeling energy supply systems of industrial production sites.
+keywords:
+  - milp
+  - linopy
+  - energy systems
+  - industrial production sites
+  - component library
+  - xarray
+license: BSD-2-Clause
+version: 1.2.5
+references:
+  - type: book
+    title: "Optimization of low-carbon energy systems from industrial to national scale"
+    authors:
+      - family-names: Baumgärtner
+        given-names: Tobias
+    year: 2020

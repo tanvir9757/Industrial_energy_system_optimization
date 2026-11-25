@@ -1,0 +1,36 @@
+----------------------------------------------------------------------------------
+agg_periods.csv — Factory energy demand
+----------------------------------------------------------------------------------
+agg_counts.csv — Representative-day frequency
+This file contains just six rows.
+cluster	count
+0	60
+1	61
+2	61
+3	61
+4	61
+5	62
+Total	366
+
+This tells the optimization how many real calendar days each representative day represents.
+
+For example, if representative day 0 consumes 1,000 kWh, its annual contribution is:
+\[
+1000 \times 60 = 60{,}000\text{ kWh}
+\]
+
+Therefore:
+- agg_periods.csv tells us how much energy is consumed.
+- agg_counts.csv tells us how often that consumption pattern occurs.
+Together, they let us approximate a full year without modelling every hour separately.
+-------------------------------------------------------------------------------
+scenario_two.csv — Future economic conditions
+10 rows · 5 data columns · two-level header
+	electricity	electricity	gas	gas	co2
+	unit_price	emissions_per_unit	unit_price	emissions_per_unit	unit_price
+period	time	steam_W	    compressed_air_W	elec_tempering_W
+0	    0	    90720	    17130.96	        40824
+0	    1	    91894.003	16901.589	        41606.883
+
+
+

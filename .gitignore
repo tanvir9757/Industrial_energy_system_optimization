@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build files
+build/
+dist/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.log
+*.tmp
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+eta_measures/measures_updated.rar

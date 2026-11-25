@@ -1,0 +1,35 @@
+{
+    "Problem": [
+        {
+            "Lower bound": 1.431583435240352,
+            "Name": "x1",
+            "Number of binary variables": 480,
+            "Number of constraints": 2592,
+            "Number of continuous variables": 2258,
+            "Number of integer variables": 480,
+            "Number of nonzeros": 7104,
+            "Number of objectives": 1,
+            "Number of variables": 2738,
+            "Sense": "minimize",
+            "Upper bound": 1.4316522477382412
+        }
+    ],
+    "Solution": [
+        {
+            "number of solutions": 0,
+            "number of solutions displayed": 0
+        }
+    ],
+    "Solver": [
+        {
+            "Error rc": 0,
+            "Message": "Model was solved to optimality (subject to tolerances), and an optimal solution is available.",
+            "Return code": "0",
+            "Status": "ok",
+            "Termination condition": "optimal",
+            "Termination message": "Model was solved to optimality (subject to tolerances), and an optimal solution is available.",
+            "Time": 21.123453855514526,
+            "Wall time": "20.223999977111816"
+        }
+    ]
+}

@@ -1,0 +1,80 @@
+{
+  "cases": [
+    {
+      "name": "steam_pipe",
+      "type": "pipe",
+      "pipe_length_m": 20,
+      "baseline": {
+        "T_medium": 90,
+        "T_ambient": 20,
+        "inner_pipe_diameter": 0.06,
+        "outer_insulation_diameters": [0.08],
+        "inner_insulation_diameters": [0.06],
+        "insulation_thermal_conductivities": [0.04],
+        "eps_outer": 0.8,
+        "location": "indoor",
+        "orientation_pipe": "horizontal",
+        "average_air_velocity": null,
+        "height_pipe": null
+      },
+      "improved": {
+        "T_medium": 90,
+        "T_ambient": 20,
+        "inner_pipe_diameter": 0.06,
+        "outer_insulation_diameters": [0.16],
+        "inner_insulation_diameters": [0.06],
+        "insulation_thermal_conductivities": [0.04],
+        "eps_outer": 0.8,
+        "location": "indoor",
+        "orientation_pipe": "horizontal",
+        "average_air_velocity": null,
+        "height_pipe": null
+      },
+      "cost_parameters": {
+        "base_costs_per_m2": 80,
+        "variable_costs_insulation_material_per_m3": 300
+      },
+      "operating": {
+        "hours_per_year": 6000,
+        "heat_source_efficiency": 0.9,
+        "energy_price_eur_per_kwh": 0.2
+      }
+    },
+    {
+      "name": "furnace_enclosure",
+      "type": "process",
+      "baseline": {
+        "T_medium": 80,
+        "T_ambient": 20,
+        "contact_with_soil": false,
+        "length": 2,
+        "width": 2,
+        "height": 2,
+        "insulation_thicknesses": [0.02],
+        "insulation_thermal_conductivities": [0.04],
+        "eps_outer": 0.8
+      },
+      "improved": {
+        "T_medium": 80,
+        "T_ambient": 20,
+        "contact_with_soil": false,
+        "length": 2,
+        "width": 2,
+        "height": 2,
+        "insulation_thicknesses": [0.12],
+        "insulation_thermal_conductivities": [0.04],
+        "eps_outer": 0.8
+      },
+      "cost_parameters": {
+        "basic_shape": "cube",
+        "base_costs_per_m2": 80,
+        "variable_costs_insulation_material_per_m3": 300
+      },
+      "operating": {
+        "hours_per_year": 6000,
+        "heat_source_efficiency": 0.9,
+        "energy_price_eur_per_kwh": 0.2
+      }
+    }
+  ]
+}
